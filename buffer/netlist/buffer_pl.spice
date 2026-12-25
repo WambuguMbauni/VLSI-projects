@@ -1,0 +1,16 @@
+** sch_path: /home/wambugu/projects/schematics/buffer.sch
+.subckt buffer_pl A Y VP VN
+*.PININFO VP:B VN:B A:I Y:O
+X1 A net1 VP VN invertor
+X2 net1 Y VP VN invertor
+.ends
+
+* expanding   symbol:  Invertor/invertor.sym # of pins=4
+** sym_path: /home/wambugu/projects/schematics/Invertor/invertor.sym
+** sch_path: /home/wambugu/projects/schematics/Invertor/invertor.sch
+.subckt invertor A Y VP VN
+*.PININFO A:I Y:O VP:B VN:B
+XM1 Y A VN sky130_fd_pr__nfet_01v8 L=0.15 W=1 nf=1
+XM2 Y A VP VP sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1
+.ends
+

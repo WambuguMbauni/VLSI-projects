@@ -1,0 +1,27 @@
+magic
+tech sky130A
+timestamp 1798033255
+<< locali >>
+rect -15 0 5 20
+rect 340 0 365 20
+<< metal1 >>
+rect -15 195 5 285
+rect -15 40 5 130
+use inverter  inverter_0
+timestamp 1797941173
+transform 1 0 110 0 1 35
+box -125 -45 65 275
+use inverter  inverter_1
+timestamp 1797941173
+transform 1 0 300 0 1 35
+box -125 -45 65 275
+<< labels >>
+rlabel locali -15 10 -15 10 7 A
+port 1 w
+rlabel locali 365 10 365 10 3 Y
+port 2 e
+rlabel metal1 -15 240 -15 240 7 VP
+port 3 w
+rlabel metal1 -15 85 -15 85 7 VN
+port 4 w
+<< end >>
